@@ -1,0 +1,18 @@
+URL:
+ /bai4/products?category=chay&limit=10
+
+↓ (RequestParam)
+category = "chay"
+limit = 10
+
+↓ (Controller)
+ModelMap:
+ key = "category" → "chay"
+ key = "limit" → 10
+ key = "message" → "Tim kiem thanh cong"
+
+↓ (View)
+File: productList.jsp
+
+↓ (Hiển thị)
+HTML hiển thị 3 biến bằng ${category}, ${limit}, ${message}
